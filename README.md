@@ -9,4 +9,4 @@ Full-stack developer building real-world business apps.
 
 **Stack:** Flutter · Dart · React · Node.js · Express · MongoDB · PHP · MySQL · Tailwind
 
-📫 Portfolio: https://akhtarhussainportfolio.netlify.app/
+
